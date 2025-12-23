@@ -1,0 +1,306 @@
+[
+  {
+    "name": "agent-patterns",
+    "path": "examples/agent-patterns",
+    "sha": "8ccc4b4d2c194d11ec1a4cadfbfaefac4f1b5956",
+    "size": 0,
+    "url": "https://api.github.com/repos/openai/openai-agents-js/contents/examples/agent-patterns?ref=main",
+    "html_url": "https://github.com/openai/openai-agents-js/tree/main/examples/agent-patterns",
+    "git_url": "https://api.github.com/repos/openai/openai-agents-js/git/trees/8ccc4b4d2c194d11ec1a4cadfbfaefac4f1b5956",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/openai/openai-agents-js/contents/examples/agent-patterns?ref=main",
+      "git": "https://api.github.com/repos/openai/openai-agents-js/git/trees/8ccc4b4d2c194d11ec1a4cadfbfaefac4f1b5956",
+      "html": "https://github.com/openai/openai-agents-js/tree/main/examples/agent-patterns"
+    }
+  },
+  {
+    "name": "ai-sdk-v1",
+    "path": "examples/ai-sdk-v1",
+    "sha": "3ffd9e6a561f5a7c3d55cbc433eab8ed0e8a6173",
+    "size": 0,
+    "url": "https://api.github.com/repos/openai/openai-agents-js/contents/examples/ai-sdk-v1?ref=main",
+    "html_url": "https://github.com/openai/openai-agents-js/tree/main/examples/ai-sdk-v1",
+    "git_url": "https://api.github.com/repos/openai/openai-agents-js/git/trees/3ffd9e6a561f5a7c3d55cbc433eab8ed0e8a6173",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/openai/openai-agents-js/contents/examples/ai-sdk-v1?ref=main",
+      "git": "https://api.github.com/repos/openai/openai-agents-js/git/trees/3ffd9e6a561f5a7c3d55cbc433eab8ed0e8a6173",
+      "html": "https://github.com/openai/openai-agents-js/tree/main/examples/ai-sdk-v1"
+    }
+  },
+  {
+    "name": "ai-sdk",
+    "path": "examples/ai-sdk",
+    "sha": "2dd3de17eec05a27d594b3b8803da2dd8ed03132",
+    "size": 0,
+    "url": "https://api.github.com/repos/openai/openai-agents-js/contents/examples/ai-sdk?ref=main",
+    "html_url": "https://github.com/openai/openai-agents-js/tree/main/examples/ai-sdk",
+    "git_url": "https://api.github.com/repos/openai/openai-agents-js/git/trees/2dd3de17eec05a27d594b3b8803da2dd8ed03132",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/openai/openai-agents-js/contents/examples/ai-sdk?ref=main",
+      "git": "https://api.github.com/repos/openai/openai-agents-js/git/trees/2dd3de17eec05a27d594b3b8803da2dd8ed03132",
+      "html": "https://github.com/openai/openai-agents-js/tree/main/examples/ai-sdk"
+    }
+  },
+  {
+    "name": "basic",
+    "path": "examples/basic",
+    "sha": "7dd1bef3941acae70689c34539ca9d04f0a00f3e",
+    "size": 0,
+    "url": "https://api.github.com/repos/openai/openai-agents-js/contents/examples/basic?ref=main",
+    "html_url": "https://github.com/openai/openai-agents-js/tree/main/examples/basic",
+    "git_url": "https://api.github.com/repos/openai/openai-agents-js/git/trees/7dd1bef3941acae70689c34539ca9d04f0a00f3e",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/openai/openai-agents-js/contents/examples/basic?ref=main",
+      "git": "https://api.github.com/repos/openai/openai-agents-js/git/trees/7dd1bef3941acae70689c34539ca9d04f0a00f3e",
+      "html": "https://github.com/openai/openai-agents-js/tree/main/examples/basic"
+    }
+  },
+  {
+    "name": "connectors",
+    "path": "examples/connectors",
+    "sha": "64b0779105369fa3571f3b033e5db2c93530edfd",
+    "size": 0,
+    "url": "https://api.github.com/repos/openai/openai-agents-js/contents/examples/connectors?ref=main",
+    "html_url": "https://github.com/openai/openai-agents-js/tree/main/examples/connectors",
+    "git_url": "https://api.github.com/repos/openai/openai-agents-js/git/trees/64b0779105369fa3571f3b033e5db2c93530edfd",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/openai/openai-agents-js/contents/examples/connectors?ref=main",
+      "git": "https://api.github.com/repos/openai/openai-agents-js/git/trees/64b0779105369fa3571f3b033e5db2c93530edfd",
+      "html": "https://github.com/openai/openai-agents-js/tree/main/examples/connectors"
+    }
+  },
+  {
+    "name": "customer-service",
+    "path": "examples/customer-service",
+    "sha": "37d8c58a6dd23a148ca0ccba13be76102c944080",
+    "size": 0,
+    "url": "https://api.github.com/repos/openai/openai-agents-js/contents/examples/customer-service?ref=main",
+    "html_url": "https://github.com/openai/openai-agents-js/tree/main/examples/customer-service",
+    "git_url": "https://api.github.com/repos/openai/openai-agents-js/git/trees/37d8c58a6dd23a148ca0ccba13be76102c944080",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/openai/openai-agents-js/contents/examples/customer-service?ref=main",
+      "git": "https://api.github.com/repos/openai/openai-agents-js/git/trees/37d8c58a6dd23a148ca0ccba13be76102c944080",
+      "html": "https://github.com/openai/openai-agents-js/tree/main/examples/customer-service"
+    }
+  },
+  {
+    "name": "docs",
+    "path": "examples/docs",
+    "sha": "2bd86759977317da140697d22da8b94b2b915500",
+    "size": 0,
+    "url": "https://api.github.com/repos/openai/openai-agents-js/contents/examples/docs?ref=main",
+    "html_url": "https://github.com/openai/openai-agents-js/tree/main/examples/docs",
+    "git_url": "https://api.github.com/repos/openai/openai-agents-js/git/trees/2bd86759977317da140697d22da8b94b2b915500",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/openai/openai-agents-js/contents/examples/docs?ref=main",
+      "git": "https://api.github.com/repos/openai/openai-agents-js/git/trees/2bd86759977317da140697d22da8b94b2b915500",
+      "html": "https://github.com/openai/openai-agents-js/tree/main/examples/docs"
+    }
+  },
+  {
+    "name": "financial-research-agent",
+    "path": "examples/financial-research-agent",
+    "sha": "8b5116976ae8e2c496de3cf3a55d1b0a01b61eee",
+    "size": 0,
+    "url": "https://api.github.com/repos/openai/openai-agents-js/contents/examples/financial-research-agent?ref=main",
+    "html_url": "https://github.com/openai/openai-agents-js/tree/main/examples/financial-research-agent",
+    "git_url": "https://api.github.com/repos/openai/openai-agents-js/git/trees/8b5116976ae8e2c496de3cf3a55d1b0a01b61eee",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/openai/openai-agents-js/contents/examples/financial-research-agent?ref=main",
+      "git": "https://api.github.com/repos/openai/openai-agents-js/git/trees/8b5116976ae8e2c496de3cf3a55d1b0a01b61eee",
+      "html": "https://github.com/openai/openai-agents-js/tree/main/examples/financial-research-agent"
+    }
+  },
+  {
+    "name": "handoffs",
+    "path": "examples/handoffs",
+    "sha": "dee308b6ebc2bacdf5134c79d224dc059d8b1023",
+    "size": 0,
+    "url": "https://api.github.com/repos/openai/openai-agents-js/contents/examples/handoffs?ref=main",
+    "html_url": "https://github.com/openai/openai-agents-js/tree/main/examples/handoffs",
+    "git_url": "https://api.github.com/repos/openai/openai-agents-js/git/trees/dee308b6ebc2bacdf5134c79d224dc059d8b1023",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/openai/openai-agents-js/contents/examples/handoffs?ref=main",
+      "git": "https://api.github.com/repos/openai/openai-agents-js/git/trees/dee308b6ebc2bacdf5134c79d224dc059d8b1023",
+      "html": "https://github.com/openai/openai-agents-js/tree/main/examples/handoffs"
+    }
+  },
+  {
+    "name": "mcp",
+    "path": "examples/mcp",
+    "sha": "b93f269eba1ecf2fa72af18f0a8c90b286c13ca0",
+    "size": 0,
+    "url": "https://api.github.com/repos/openai/openai-agents-js/contents/examples/mcp?ref=main",
+    "html_url": "https://github.com/openai/openai-agents-js/tree/main/examples/mcp",
+    "git_url": "https://api.github.com/repos/openai/openai-agents-js/git/trees/b93f269eba1ecf2fa72af18f0a8c90b286c13ca0",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/openai/openai-agents-js/contents/examples/mcp?ref=main",
+      "git": "https://api.github.com/repos/openai/openai-agents-js/git/trees/b93f269eba1ecf2fa72af18f0a8c90b286c13ca0",
+      "html": "https://github.com/openai/openai-agents-js/tree/main/examples/mcp"
+    }
+  },
+  {
+    "name": "memory",
+    "path": "examples/memory",
+    "sha": "3a843836651df5c3202eeb339eb31df095f33995",
+    "size": 0,
+    "url": "https://api.github.com/repos/openai/openai-agents-js/contents/examples/memory?ref=main",
+    "html_url": "https://github.com/openai/openai-agents-js/tree/main/examples/memory",
+    "git_url": "https://api.github.com/repos/openai/openai-agents-js/git/trees/3a843836651df5c3202eeb339eb31df095f33995",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/openai/openai-agents-js/contents/examples/memory?ref=main",
+      "git": "https://api.github.com/repos/openai/openai-agents-js/git/trees/3a843836651df5c3202eeb339eb31df095f33995",
+      "html": "https://github.com/openai/openai-agents-js/tree/main/examples/memory"
+    }
+  },
+  {
+    "name": "model-providers",
+    "path": "examples/model-providers",
+    "sha": "fd5909b0245d16c21783fae312c490384d0aff69",
+    "size": 0,
+    "url": "https://api.github.com/repos/openai/openai-agents-js/contents/examples/model-providers?ref=main",
+    "html_url": "https://github.com/openai/openai-agents-js/tree/main/examples/model-providers",
+    "git_url": "https://api.github.com/repos/openai/openai-agents-js/git/trees/fd5909b0245d16c21783fae312c490384d0aff69",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/openai/openai-agents-js/contents/examples/model-providers?ref=main",
+      "git": "https://api.github.com/repos/openai/openai-agents-js/git/trees/fd5909b0245d16c21783fae312c490384d0aff69",
+      "html": "https://github.com/openai/openai-agents-js/tree/main/examples/model-providers"
+    }
+  },
+  {
+    "name": "nextjs",
+    "path": "examples/nextjs",
+    "sha": "5b66b0bd76298233811631d1560b9cfb3af1fec1",
+    "size": 0,
+    "url": "https://api.github.com/repos/openai/openai-agents-js/contents/examples/nextjs?ref=main",
+    "html_url": "https://github.com/openai/openai-agents-js/tree/main/examples/nextjs",
+    "git_url": "https://api.github.com/repos/openai/openai-agents-js/git/trees/5b66b0bd76298233811631d1560b9cfb3af1fec1",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/openai/openai-agents-js/contents/examples/nextjs?ref=main",
+      "git": "https://api.github.com/repos/openai/openai-agents-js/git/trees/5b66b0bd76298233811631d1560b9cfb3af1fec1",
+      "html": "https://github.com/openai/openai-agents-js/tree/main/examples/nextjs"
+    }
+  },
+  {
+    "name": "realtime-demo",
+    "path": "examples/realtime-demo",
+    "sha": "94fcfcb3a4e1f16b620761b8032db1b3fe8fc971",
+    "size": 0,
+    "url": "https://api.github.com/repos/openai/openai-agents-js/contents/examples/realtime-demo?ref=main",
+    "html_url": "https://github.com/openai/openai-agents-js/tree/main/examples/realtime-demo",
+    "git_url": "https://api.github.com/repos/openai/openai-agents-js/git/trees/94fcfcb3a4e1f16b620761b8032db1b3fe8fc971",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/openai/openai-agents-js/contents/examples/realtime-demo?ref=main",
+      "git": "https://api.github.com/repos/openai/openai-agents-js/git/trees/94fcfcb3a4e1f16b620761b8032db1b3fe8fc971",
+      "html": "https://github.com/openai/openai-agents-js/tree/main/examples/realtime-demo"
+    }
+  },
+  {
+    "name": "realtime-next",
+    "path": "examples/realtime-next",
+    "sha": "b51f4d08668be27d8f901f3d9de8d491cb2b60a5",
+    "size": 0,
+    "url": "https://api.github.com/repos/openai/openai-agents-js/contents/examples/realtime-next?ref=main",
+    "html_url": "https://github.com/openai/openai-agents-js/tree/main/examples/realtime-next",
+    "git_url": "https://api.github.com/repos/openai/openai-agents-js/git/trees/b51f4d08668be27d8f901f3d9de8d491cb2b60a5",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/openai/openai-agents-js/contents/examples/realtime-next?ref=main",
+      "git": "https://api.github.com/repos/openai/openai-agents-js/git/trees/b51f4d08668be27d8f901f3d9de8d491cb2b60a5",
+      "html": "https://github.com/openai/openai-agents-js/tree/main/examples/realtime-next"
+    }
+  },
+  {
+    "name": "realtime-twilio-sip",
+    "path": "examples/realtime-twilio-sip",
+    "sha": "cc07f502c712ffdaf4ae2793572ecbf79d095d95",
+    "size": 0,
+    "url": "https://api.github.com/repos/openai/openai-agents-js/contents/examples/realtime-twilio-sip?ref=main",
+    "html_url": "https://github.com/openai/openai-agents-js/tree/main/examples/realtime-twilio-sip",
+    "git_url": "https://api.github.com/repos/openai/openai-agents-js/git/trees/cc07f502c712ffdaf4ae2793572ecbf79d095d95",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/openai/openai-agents-js/contents/examples/realtime-twilio-sip?ref=main",
+      "git": "https://api.github.com/repos/openai/openai-agents-js/git/trees/cc07f502c712ffdaf4ae2793572ecbf79d095d95",
+      "html": "https://github.com/openai/openai-agents-js/tree/main/examples/realtime-twilio-sip"
+    }
+  },
+  {
+    "name": "realtime-twilio",
+    "path": "examples/realtime-twilio",
+    "sha": "4a7abfff9148195f55a2bbd27a407039b69a3675",
+    "size": 0,
+    "url": "https://api.github.com/repos/openai/openai-agents-js/contents/examples/realtime-twilio?ref=main",
+    "html_url": "https://github.com/openai/openai-agents-js/tree/main/examples/realtime-twilio",
+    "git_url": "https://api.github.com/repos/openai/openai-agents-js/git/trees/4a7abfff9148195f55a2bbd27a407039b69a3675",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/openai/openai-agents-js/contents/examples/realtime-twilio?ref=main",
+      "git": "https://api.github.com/repos/openai/openai-agents-js/git/trees/4a7abfff9148195f55a2bbd27a407039b69a3675",
+      "html": "https://github.com/openai/openai-agents-js/tree/main/examples/realtime-twilio"
+    }
+  },
+  {
+    "name": "research-bot",
+    "path": "examples/research-bot",
+    "sha": "4b0bd449d87724f1f312c0eae41b4a4e09fd1918",
+    "size": 0,
+    "url": "https://api.github.com/repos/openai/openai-agents-js/contents/examples/research-bot?ref=main",
+    "html_url": "https://github.com/openai/openai-agents-js/tree/main/examples/research-bot",
+    "git_url": "https://api.github.com/repos/openai/openai-agents-js/git/trees/4b0bd449d87724f1f312c0eae41b4a4e09fd1918",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/openai/openai-agents-js/contents/examples/research-bot?ref=main",
+      "git": "https://api.github.com/repos/openai/openai-agents-js/git/trees/4b0bd449d87724f1f312c0eae41b4a4e09fd1918",
+      "html": "https://github.com/openai/openai-agents-js/tree/main/examples/research-bot"
+    }
+  },
+  {
+    "name": "tools",
+    "path": "examples/tools",
+    "sha": "3ff30d94288400514f256042ea117b3cdf270b13",
+    "size": 0,
+    "url": "https://api.github.com/repos/openai/openai-agents-js/contents/examples/tools?ref=main",
+    "html_url": "https://github.com/openai/openai-agents-js/tree/main/examples/tools",
+    "git_url": "https://api.github.com/repos/openai/openai-agents-js/git/trees/3ff30d94288400514f256042ea117b3cdf270b13",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/openai/openai-agents-js/contents/examples/tools?ref=main",
+      "git": "https://api.github.com/repos/openai/openai-agents-js/git/trees/3ff30d94288400514f256042ea117b3cdf270b13",
+      "html": "https://github.com/openai/openai-agents-js/tree/main/examples/tools"
+    }
+  }
+]
