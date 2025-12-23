@@ -42,11 +42,22 @@ The script also prints a trace of the execution, showing tool calls and handoffs
 node agent-handoff.js
 ```
 
+### Data Analysis with Code Interpreter
+This example demonstrates a multi-agent workflow that uses the built-in **Code Interpreter** tool to analyze data.
+1.  **Data Generator Agent**: Generates a synthetic CSV dataset (monthly sales data).
+2.  **Data Analyst Agent**: Receives the CSV and writes a Python script to analyze it (e.g., calculate total revenue).
+3.  **Code Executor Agent**: Uses the `codeInterpreterTool` to execute the generated Python code and reports the results.
+
+```bash
+node agent-data-analysis.js
+```
+
 ## Structure
 
 - `agent.js`: Basic agent setup.
 - `agent-with-tool.js`: Agent with a custom tool definition using Zod for schema validation.
 - `agent-handoff.js`: Multi-agent workflow demonstrating handoffs and custom execution tracing.
+- `agent-data-analysis.js`: Example using the built-in Code Interpreter tool for data analysis.
 
 ## Configuring Agents
 
